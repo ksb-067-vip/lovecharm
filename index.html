@@ -1,1 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>LoveCharm</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+<!-- IDIOMA -->
+<div id="languageScreen" class="screen">
+  <h2>🌍 Choose Language</h2>
+
+  <div class="lang"><input type="radio" name="lang" value="es"> Español</div>
+  <div class="lang"><input type="radio" name="lang" value="en"> English</div>
+  <div class="lang"><input type="radio" name="lang" value="fr"> Français</div>
+
+  <button onclick="setLanguage()">Aplicar</button>
+</div>
+
+<!-- INSTRUCCIONES -->
+<div id="introScreen" class="screen hidden">
+  <h2>Instrucciones</h2>
+  <p id="introText"></p>
+  <button onclick="goRegister()">Aceptar</button>
+</div>
+
+<!-- REGISTRO -->
+<div id="registerScreen" class="screen hidden">
+  <h2>Registro</h2>
+  <input id="name" placeholder="Nombre"><br><br>
+  <input id="age" type="number" placeholder="Edad"><br><br>
+  <button onclick="register()">Continuar</button>
+</div>
+
+<!-- APP -->
+<div id="app" class="hidden">
+
+  <header>
+    <h1>❤️ LoveCharm</h1>
+    <div class="icons">
+      <button onclick="openConfig()">❤️</button>
+      <button onclick="openRanking()">🏆</button>
+      <button onclick="openSearch()">🔍</button>
+      <button onclick="openMatches()">⚖️</button>
+    </div>
+  </header>
+
+  <div id="radar">
+    <div class="circle"></div>
+    <p id="radarText"></p>
+  </div>
+
+</div>
+
+<div id="modal" class="hidden"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
