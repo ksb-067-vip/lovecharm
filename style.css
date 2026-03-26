@@ -1,0 +1,127 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: radial-gradient(circle at center, #1a1a2e, #0f0f1a);
+  color: white;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+}
+
+header h1 {
+  font-size: 20px;
+}
+
+/* ICONOS */
+.icons button {
+  margin: 5px;
+  font-size: 20px;
+  border: none;
+  background: none;
+  color: white;
+}
+
+/* RADAR */
+#radar {
+  margin-top: 40px;
+  position: relative;
+}
+
+.circle {
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  margin: auto;
+  border: 2px solid rgba(255, 77, 109, 0.5);
+  position: relative;
+  overflow: hidden;
+}
+
+.circle::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 2px solid #ff4d6d;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(0.8); opacity: 0.8; }
+  100% { transform: scale(1.5); opacity: 0; }
+}
+
+/* TEXTO RADAR */
+#radarText {
+  margin-top: 20px;
+  font-size: 16px;
+  color: #ffccd5;
+}
+
+/* PANTALLAS */
+.screen {
+  padding: 25px;
+  text-align: center;
+}
+
+/* BOTONES */
+button {
+  background: linear-gradient(45deg, #ff4d6d, #ff758f);
+  border: none;
+  padding: 12px 20px;
+  border-radius: 25px;
+  color: white;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+/* MODAL */
+#modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.8);
+  padding: 20px;
+  overflow: auto;
+}
+
+/* TARJETAS */
+.card {
+  background: rgba(255,255,255,0.05);
+  border-radius: 15px;
+  padding: 15px;
+  margin: 10px;
+  backdrop-filter: blur(8px);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* INPUT */
+input {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  width: 80%;
+}
+
+/* OCULTO */
+.hidden {
+  display: none;
+}
+.card:hover {
+  transform: scale(1.03);
+  transition: 0.3s;
+}
